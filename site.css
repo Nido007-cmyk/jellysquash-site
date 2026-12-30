@@ -51,7 +51,7 @@ button{font:inherit;color:inherit}
 #tab:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:19px}
 .p,.aro{position:absolute;left:0;top:0;width:16.6667%;height:14.2857%}
 .p{transition:transform .26s cubic-bezier(.34,1.35,.5,1)}
-.p i{position:absolute;inset:4%;background:url(/img/bits/board.webp) 0 0/600% 400%;transition:transform .14s ease-out}
+.p i{position:absolute;inset:4%;background:url(/img/bits/board.webp) 0 0/600% 600%;transition:transform .14s ease-out}
 .coge{z-index:2}.coge i{transform:scale(1.14)}
 .pop{z-index:3;pointer-events:none}.pop i{animation:pop .26s ease-in forwards}
 @keyframes pop{30%{transform:scale(1.28,.8);opacity:1}100%{transform:scale(1.5);opacity:0}}
