@@ -233,3 +233,48 @@ details[open] p{animation:baja .32s cubic-bezier(.2,.9,.3,1)}@keyframes baja{fro
 .cielo,.fondo div,.vida img,.juega::before,.especiales::before,.jefes::before,.capturas::before,.faq::before,.ayuda::before,footer::before{will-change:transform}
 /* the drip ends in air: no hairline at the edge of its picture */
 .juega::before,.especiales::before,.jefes::before,.capturas::before,.faq::before,.ayuda::before,footer::before{clip-path:inset(0 0 3px)}
+
+/* ---------- the board is the first thing you see and touch ---------- */
+.heroe{--alto:calc(100svh - 60px);display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;min-height:0;padding:0 var(--orilla)}
+.heroe h1{margin-top:clamp(.35rem,1.2svh,1rem)}
+.heroe h1 img{width:min(56vw,calc(var(--alto)*.235))}
+.heroe .lema{margin-top:.2rem;font-size:clamp(1.02rem,2.35svh,1.35rem);line-height:1.18;max-width:25ch}
+.heroe .mesa{width:min(100%,25rem,calc((var(--alto) - var(--alto)*.138 - 9.6rem)*.857));margin-top:clamp(.5rem,1.4svh,1rem);padding:10px;border-radius:26px;z-index:1}
+.heroe #tab{border-radius:17px}
+.heroe .acc{margin-top:clamp(.95rem,2.2svh,1.3rem)}
+.boton.espera{background:linear-gradient(#5aa4ff,#1766e6);text-shadow:0 2px 0 #0b3f9c;box-shadow:0 6px 0 #0d4bb3,0 14px 22px rgba(43,11,74,.35),inset 0 3px 0 rgba(255,255,255,.55);padding-block:.6rem}
+.boton.espera:active{box-shadow:0 1px 0 #0d4bb3,0 4px 8px rgba(43,11,74,.3),inset 0 3px 0 rgba(255,255,255,.4)}
+.heroe .dicho{position:relative;z-index:1;margin-top:1.9rem;width:min(100%,25rem);padding:1.1rem 1.3rem 1.3rem;border-radius:26px;background:rgba(255,247,252,.94);border:4px solid #fff;box-shadow:0 8px 0 rgba(194,58,128,.55),0 18px 26px rgba(43,11,74,.25)}
+.heroe .dicho p{margin-top:.55rem;font-size:1.05rem;line-height:1.45}.heroe .dicho .cuenta{margin-top:0;font-size:1.15rem;font-weight:700}.heroe .fin{color:var(--gel);font-weight:700}
+.heroe .corro{min-height:15.5rem;flex:none}
+.especiales{--gotea:linear-gradient(90deg,#ff7ab8,#c06bff 50%,#59b4ff)}
+@media (min-width:900px){
+.heroe{grid-template-columns:minmax(0,31rem) minmax(0,27rem);justify-content:center;column-gap:5rem;align-content:center;min-height:min(calc(100svh - 66px),62rem);grid-template-rows:auto auto auto auto auto}
+.heroe h1{grid-area:1/1;align-self:end;margin-top:1.5rem}.heroe h1 img{width:min(100%,27rem,46svh)}
+.heroe .lema{grid-area:2/1;font-size:clamp(1.3rem,1rem + 1vw,1.75rem)}
+.heroe .acc{grid-area:3/1}
+.heroe .dicho{grid-area:4/1;margin-top:1.5rem;width:min(100%,27rem)}
+.heroe .mesa{grid-area:1/2/5/3;align-self:center;width:min(27rem,calc((100svh - 17rem)*.857));margin-top:1.5rem}
+.heroe .corro{grid-area:5/1/6/3;min-height:7.5rem}
+}
+/* no scrollbars: a finger, a wheel or the round buttons */
+.galeria,.riel,.abanico{scrollbar-width:none}.galeria::-webkit-scrollbar,.riel::-webkit-scrollbar,.abanico::-webkit-scrollbar{display:none}
+.galeria::after{content:"";flex:0 0 1.5rem}
+.galeria li{flex-basis:min(72vw,20rem)}
+.galeria p{min-height:4.2rem}
+.flechas{display:flex;gap:1rem;max-width:70rem;margin:.75rem auto 0;padding:0 var(--orilla);position:relative;z-index:2}
+.flechas.claras{justify-content:center;margin-top:.25rem}.flechas.claras button{width:52px;height:52px}
+/* every land the same height, one line or two */
+.tierra{flex-basis:7.4rem;justify-content:flex-start;font-size:1rem}
+.tierra>span{min-height:2.3em;display:grid;place-items:center;text-wrap:balance}
+html[data-l=en] .tierra>[lang=es],html[data-l=es] .tierra>[lang=en]{display:none}
+/* the foot: help, privacy and erasing, side by side */
+.junto{display:grid;gap:.75rem 3rem;justify-items:center;align-items:center;margin-top:.5rem}.junto p{margin:0}
+.correo{font-weight:800;font-size:1.3rem}footer nav a{font-size:1.1rem}
+@media (min-width:760px){.junto{grid-template-columns:auto auto;justify-content:center;text-align:left}.galeria li{flex-basis:21.5rem}}
+/* a name shows only when its card is whole: never cut in the middle of a word */
+.galeria li>p,.tierra>span{transition:opacity .2s ease-out}.galeria .media>p,.riel .media>span{opacity:0}
+.boton{white-space:nowrap}.heroe .boton{font-size:clamp(1.02rem,5.2vw,1.3rem)}
+.heroe .dicho{background:#fff7fc}
+/* the smallest phones give the line of text to the board */
+@media (max-height:540px) and (max-width:899px){.heroe .lema{display:none}.heroe .mesa{width:min(100%,calc((var(--alto) - var(--alto)*.138 - 7rem)*.857));margin-top:.7rem}}
