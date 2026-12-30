@@ -1,85 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jelly Squash · Official Site · Sitio oficial</title>
-<meta name="description" content="Jelly Squash is a jelly match-3 puzzle game coming to Facebook Instant Games. Un juego de rompecabezas match-3 de gelatinas en camino a Facebook Instant Games.">
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
-    background: linear-gradient(160deg, #1d1033 0%, #2b1650 55%, #3a1160 100%);
-    color: #fdf7ff;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 48px 20px 40px;
-  }
-  .card {
-    max-width: 680px;
-    width: 100%;
-    background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.14);
-    border-radius: 24px;
-    padding: 44px 36px;
-    text-align: center;
-    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
-  }
-  .jellies { font-size: 44px; letter-spacing: 10px; margin-bottom: 10px; }
-  .j1 { color: #ff6fa5; } .j2 { color: #7be382; } .j3 { color: #c39bff; } .j4 { color: #ffd166; }
-  h1 {
-    font-size: 56px;
-    line-height: 1.05;
-    font-weight: 800;
-    background: linear-gradient(90deg, #ff6fa5, #c39bff 55%, #7be382);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    margin-bottom: 14px;
-  }
-  .tagline { font-size: 20px; color: #efe3ff; margin-bottom: 6px; }
-  .tagline-es { font-size: 17px; color: #cdbcf0; margin-bottom: 28px; }
-  .badge {
-    display: inline-block;
-    background: linear-gradient(90deg, #ff6fa5, #a55eea);
-    color: #fff;
-    font-weight: 700;
-    font-size: 15px;
-    padding: 10px 22px;
-    border-radius: 999px;
-    margin-bottom: 30px;
-  }
-  .links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px; }
-  .links a {
-    color: #1d1033;
-    background: #7be382;
-    text-decoration: none;
-    font-weight: 700;
-    padding: 12px 20px;
-    border-radius: 14px;
-    font-size: 15px;
-  }
-  .links a.alt { background: #c39bff; }
-  .contact { font-size: 16px; color: #efe3ff; }
-  .contact a { color: #ffd166; font-weight: 700; text-decoration: none; }
-  footer { margin-top: 26px; font-size: 13px; color: #9d8bc7; text-align: center; }
-</style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Jelly Squash · A candy world of jelly puzzles</title>
+<meta name="description" content="A match-3 puzzle game with 500 levels and fifty jelly bosses. In English and Spanish. Coming to Facebook Instant Games.">
+<link rel="canonical" href="https://jellysquash.com/">
+<meta property="og:title" content="Jelly Squash · A candy world of jelly puzzles">
+<meta property="og:description" content="A match-3 puzzle game with 500 levels and fifty jelly bosses. In English and Spanish. Coming to Facebook Instant Games.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jellysquash.com/">
+<meta property="og:image" content="https://jellysquash.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8b3dff">
+<link rel="icon" type="image/png" sizes="64x64" href="/img/icon-64.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/site.css">
 </head>
-<body>
-  <div class="card">
-    <div class="jellies" aria-hidden="true"><span class="j1">●</span><span class="j2">●</span><span class="j3">●</span><span class="j4">●</span></div>
-    <h1>Jelly Squash</h1>
-    <p class="tagline">A squishy jelly match-3 puzzle game, on its way to Facebook Instant Games.</p>
-    <p class="tagline-es">Un juego de rompecabezas match-3 de gelatinas, en camino a Facebook Instant Games.</p>
-    <span class="badge">Coming soon · Muy pronto</span>
-    <div class="links">
-      <a href="privacy.html">Privacy Policy · Privacidad</a>
-      <a class="alt" href="data-deletion.html">Data Deletion · Borrar mis datos</a>
-    </div>
-    <p class="contact">Support · Soporte: <a href="mailto:soporte@jellysquash.com">soporte@jellysquash.com</a></p>
-  </div>
-  <footer>© 2026 Jelly Squash. All rights reserved. · Todos los derechos reservados.</footer>
+<body class="inicio">
+<header class="cielo">
+<h1><img src="/img/logo.webp" width="1006" height="589" alt="Jelly Squash"></h1>
+<p class="lema">Match, melt and squash your way through a candy world.</p>
+<p class="pronto">Coming to Facebook Instant Games</p>
+<div class="fila" aria-hidden="true"><img class="j j0" src="/img/j-green.webp" alt="" height="300"><img class="j j1" src="/img/j-yellow.webp" alt="" height="300"><img class="j j2" src="/img/j-red.webp" alt="" height="300"><img class="j j3" src="/img/j-orange.webp" alt="" height="300"><img class="j j4" src="/img/j-blue.webp" alt="" height="300"><img class="j j5" src="/img/j-purple.webp" alt="" height="300"></div>
+</header>
+<main>
+<section class="escena">
+<div><h2>Boards of every shape</h2><p>Swap jellies to line up three or more. Four or five in a row make a special jelly, and two specials swapped together set off something bigger. There are 500 levels, and each one can be beaten without paying.</p></div>
+<figure><img src="/img/board.webp" width="720" height="1280" alt="A Jelly Squash board shaped like a cloud, with red, blue, yellow, purple and orange jellies" loading="lazy"></figure>
+</section>
+<section class="escena vuelta">
+<div><h2>Fifty bosses who play back</h2><p>One waits every ten levels, and each has a trick of its own: frost, locks, chocolate, bombs. It tells you what is coming before it does it, so you can get there first.</p></div>
+<figure><img src="/img/boss.webp" width="720" height="1280" alt="A boss level: a crowned cheese jelly sits on the corner of the board above its health bar" loading="lazy"></figure>
+</section>
+<section class="escena">
+<div><h2>Thirty-four lands to cross</h2><p>From the sauces to the great treasure, the road goes on through lands of fruit, bread, ice cream and honey. On the way there is a new daily challenge, a weekly Night Run and an album of stickers to fill.</p></div>
+<figure><img src="/img/world.webp" width="720" height="1280" alt="The map of the game: a pink road with numbered levels crossing a land of sauces" loading="lazy"></figure>
+</section>
+<section class="es" lang="es">
+<h2>Un mundo de gelatina, también en español</h2>
+<p>Jelly Squash es un juego de combinar gelatinas con 500 niveles, cincuenta jefes y treinta y cuatro tierras. Está entero en español y en inglés, y todos los niveles se pueden pasar sin pagar. Pronto en Juegos instantáneos de Facebook.</p>
+<p><a href="/privacy.html#es">Privacidad</a> <a href="/data-deletion.html#es">Borrar tus datos</a></p>
+</section>
+</main>
+<footer>
+<nav aria-label="Pages"><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/data-deletion.html">Delete your data</a></nav>
+<p>Support · <span lang="es">Soporte</span>: <a href="mailto:soporte@jellysquash.com">soporte@jellysquash.com</a></p>
+<p>© 2026 Jelly Squash. Facebook and Meta do not make, sponsor or run this game.</p>
+</footer>
 </body>
 </html>
