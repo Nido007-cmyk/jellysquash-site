@@ -231,3 +231,5 @@ details[open] p{animation:baja .32s cubic-bezier(.2,.9,.3,1)}@keyframes baja{fro
 
 /* moved by the graphics chip, not redrawn */
 .cielo,.fondo div,.vida img,.juega::before,.especiales::before,.jefes::before,.capturas::before,.faq::before,.ayuda::before,footer::before{will-change:transform}
+/* the drip ends in air: no hairline at the edge of its picture */
+.juega::before,.especiales::before,.jefes::before,.capturas::before,.faq::before,.ayuda::before,footer::before{clip-path:inset(0 0 3px)}
