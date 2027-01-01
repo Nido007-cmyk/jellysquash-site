@@ -367,3 +367,21 @@ footer{background:linear-gradient(#4b16a8,#240660);--gotea:#1766d6}
 @media (min-width:900px){.heroe>.cielo,.heroe>h1{order:0}.heroe .mesa{order:1}.heroe .acc{order:2}.barrita{order:3;margin-top:.5rem;padding:.35rem 1.6rem;gap:1.75rem}.heroe .dicho{display:none}.heroe .corro{order:4}}
 @media (max-width:899px){.barrita .regalos>span{max-width:5rem}}
 @media (max-height:540px) and (max-width:899px){.heroe h1 img{width:calc(var(--alto)*.17)}.heroe .mesa{width:min(100%,calc((var(--alto) - var(--alto)*.1 - 8.9rem)*.857))}.heroe .acc{margin-top:.35rem}.barrita{margin-top:.2rem}}
+
+/* the board painted with the game's own pictures */
+.heroe .mesa{--an:min(calc(100vw - 1.5rem),25rem,calc((100svh - 60px - 6.5rem)*.72));position:relative;width:var(--an);aspect-ratio:390/600;margin-top:.5rem;padding:0;border:0;border-image:none;border-radius:calc(var(--an)*.075);filter:none;box-shadow:0 0 0 4px #fff,0 0 0 9px #ff6fb5,0 0 0 11px #c9377f,0 22px 34px 6px rgba(20,2,60,.45);overflow:visible;background:#8fc8ff}
+#juego{display:block;width:100%;height:100%;border-radius:inherit}
+.heroe #tab{position:absolute;aspect-ratio:auto;border-radius:12px;background:none;box-shadow:none;overflow:visible;touch-action:none;cursor:grab}.heroe #tab:focus{outline:none}
+.ayudas{position:absolute;left:3%;bottom:2%;display:flex;gap:2%;width:44%}
+.ayudas button{position:relative;width:29%;padding:0;border:0;background:none;cursor:pointer;transition:transform .14s ease-out}.ayudas img{display:block;width:100%;height:auto}
+.ayudas b{position:absolute;right:2%;bottom:8%;min-width:1.5em;height:1.5em;border-radius:99px;border:2px solid #fff;background:linear-gradient(#ff5a78,#d4123c);color:#fff;font:800 .78rem/1.3em "Baloo 2",sans-serif}
+.ayudas button:active{transform:scale(.94)}.ayudas button:disabled{opacity:.45;cursor:default}.ayudas button[aria-pressed=true]{transform:translateY(-6%) scale(1.14);filter:drop-shadow(0 0 8px #fff)}.ayudas button:focus-visible{outline:3px solid #fff;border-radius:16px}
+.placa[hidden]{display:none}.placa{position:absolute;inset:0;z-index:3;display:grid;place-items:center;border-radius:inherit;background:rgba(43,5,96,.45);animation:aparece .2s ease-out}
+.placa>div{width:84%;border:solid transparent;border-width:22px 24px 26px;border-image:url(/img/kit-p-rosa.webp) 96 96 112 fill/36px 36px 42px/6px stretch;text-align:center;animation:brota .5s cubic-bezier(.3,1.5,.5,1)}
+.placa p{margin:0}.grita{font:400 clamp(1.6rem,7.4vw,2.05rem)/1.05 Shrikhand,serif;color:#fff;-webkit-text-stroke:.26em #c4125a;paint-order:stroke fill;padding-top:.3rem}
+.astros{display:flex;justify-content:center;margin:.5rem 0 .7rem}.astros img{width:27%;height:auto;animation:brota .5s cubic-bezier(.3,1.6,.5,1) both}.astros img:nth-child(1){animation-delay:.2s}.astros img:nth-child(2){animation-delay:.38s;margin-top:-6%}.astros img:nth-child(3){animation-delay:.56s}
+.placa .cuenta1{font-size:1rem;font-weight:700;line-height:1.3;color:#3a1060;margin-bottom:.7rem}.placa .boton{cursor:pointer}
+.gana .g0,.gana .g0a,.gana .cuenta1,.todo .g0,.todo .g1a,.casi .g1,.casi .g1a,.casi .astros,.casi .cuenta1{display:none}.casi .grita{margin-bottom:.9rem}
+@keyframes brota{from{transform:scale(.3);opacity:0}}@keyframes aparece{from{opacity:0}}
+@media (max-width:899px){.heroe h1{margin-top:.4rem}.heroe h1 img{width:min(40vw,20svh)}.heroe .acc{margin-top:1.5rem}}
+@media (min-width:900px){.heroe h1 img{width:min(17rem,23svh)}.heroe .mesa{--an:min(27rem,calc((100svh - 66px - 23svh*.6 - 7.4rem)*.65))}.heroe .acc{margin-top:1.35rem}.grita{font-size:clamp(1.3rem,3.4svh,2rem)}}
