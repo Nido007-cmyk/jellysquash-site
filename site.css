@@ -385,3 +385,5 @@ footer{background:linear-gradient(#4b16a8,#240660);--gotea:#1766d6}
 @keyframes brota{from{transform:scale(.3);opacity:0}}@keyframes aparece{from{opacity:0}}
 @media (max-width:899px){.heroe h1{margin-top:.4rem}.heroe h1 img{width:min(40vw,20svh)}.heroe .acc{margin-top:1.5rem}}
 @media (min-width:900px){.heroe h1 img{width:min(17rem,23svh)}.heroe .mesa{--an:min(27rem,calc((100svh - 66px - 23svh*.6 - 7.4rem)*.65))}.heroe .acc{margin-top:1.35rem}.grita{font-size:clamp(1.3rem,3.4svh,2rem)}}
+#juego,.ayudas{transition:opacity .3s ease-out}.trae #juego,.trae .ayudas{opacity:0}
+.mesa.trae::before{content:"";position:absolute;inset:0;margin:auto;width:84px;height:84px;background:url(/img/j-purple.webp) center/contain no-repeat;animation:espera .7s ease-in-out infinite alternate;transform-origin:50% 100%}@keyframes espera{from{transform:scale(1.1,.88)}to{transform:scale(.94,1.1) translateY(-14px)}}
