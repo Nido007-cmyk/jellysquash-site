@@ -4,6 +4,7 @@
 <style>html,body{height:100%;margin:0;background:linear-gradient(#1e9bff,#54c0ff 45%,#7ed957);font:600 18px/1.4 system-ui,sans-serif;color:#fff;text-align:center}body{display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;box-sizing:border-box}img{width:96px;animation:b .6s ease-in-out infinite alternate}@keyframes b{to{transform:translateY(-16px)}}p{margin:0;max-width:20em}</style></head>
 <body><img src="/img/j-purple.webp" alt=""><p id="m">Jelly Squash</p>
 <script>
+if (!window.isSecureContext && location.protocol === 'http:') location.replace('https://' + location.host + location.pathname + location.hash); else
 (async () => { const di = t => { const m = document.getElementById('m'); if (m) m.textContent = t; }, es = /^es/i.test(navigator.language || ''); let k = location.hash.slice(1); try { if (k) localStorage.setItem('jsq-llave', k); else k = localStorage.getItem('jsq-llave') || ''; } catch (e) {}
   const roto = () => di(es ? 'Este enlace está incompleto. Pide que te lo manden otra vez.' : 'This link is incomplete. Ask for it again.');
   let K; try { const s = atob(k.replace(/-/g, '+').replace(/_/g, '/')); if (s.length !== 32) throw 0; K = await crypto.subtle.importKey('raw', Uint8Array.from(s, c => c.charCodeAt(0)), 'AES-GCM', false, ['decrypt']); } catch (e) { return roto(); }
